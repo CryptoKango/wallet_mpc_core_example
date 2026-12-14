@@ -1,0 +1,29 @@
+name: MpcPhoneDemoBindings
+description: Native entry points for the two-party MPC phone example.
+output: lib/generated/mpc_phone_demo_bindings.dart
+ffi-native:
+  asset-id: 'package:mpc_phone_example/native_demo.dart'
+headers:
+  entry-points:
+    - native/include/cndt_mpc_phone_demo.h
+  include-directives:
+    - '**/cndt_mpc_phone_demo.h'
+exclude-all-by-default: true
+functions:
+  include:
+    - 'cndt_demo_create'
+    - 'cndt_usb_phone'
+    - 'cndt_demo_open'
+    - 'cndt_demo_operation'
+    - 'cndt_demo_close'
+    - 'cndt_demo_phone_package'
+  rename:
+    'cndt_demo_create': 'cndtDemoCreate'
+    'cndt_usb_phone': 'cndtUsbPhone'
+    'cndt_demo_open': 'cndtDemoOpen'
+    'cndt_demo_operation': 'cndtDemoOperation'
+    'cndt_demo_close': 'cndtDemoClose'
+    'cndt_demo_phone_package': 'cndtDemoPhonePackage'
+comments:
+  style: any
+  length: full

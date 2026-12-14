@@ -1,0 +1,22 @@
+name: mpc_phone_example
+description: CNDT 双端 MPC 钱包 Flutter 联调示例
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: '>=3.12.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  ffi: ^2.2.0
+  hooks: 1.0.2
+  code_assets: 1.0.0
+  qr_flutter: ^4.1.0
+dev_dependencies:
+  ffigen: 20.1.1
+  integration_test:
+    sdk: flutter
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
